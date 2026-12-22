@@ -1,3 +1,3 @@
-# [Repos moved to forgejo git.davidon.top](https://g.davidon.top) with mirrors [on codeberg](https://codeberg.org/DavidOnTop)
+# [Repos moved to sourcehut sr.ht/~davidontop](https://git.sr.ht/~davidontop)
 
 # [gpg public key](https://l.davidon.top/pubkey)
